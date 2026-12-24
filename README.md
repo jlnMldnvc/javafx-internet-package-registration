@@ -93,8 +93,6 @@ with a TableView. I extended it into a different application:
 | Default look, SplitPane layout | GridPane/VBox layout, custom CSS theme, icons, draggable undecorated window |
 | Errors stored as a list in a property | `ObservableList<String>` of errors inside each model, validated at person and package level |
 
-The original exercise is kept in `examples/person-form/` for comparison.
-
 ## Manual test checklist
 
 - App starts, table shows 3 sample contracts
@@ -112,7 +110,3 @@ The original exercise is kept in `examples/person-form/` for comparison.
 ## Credits
 
 Icons: Google Material Symbols (Apache License 2.0).
-
-## License
-
-MIT
